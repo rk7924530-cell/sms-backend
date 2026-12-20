@@ -9,6 +9,9 @@
  *  - 40 Messages (10 per device)
  */
 
+import dns from "dns";
+dns.setServers(["8.8.8.8", "8.8.4.4"]);
+
 import "dotenv/config";
 import mongoose from "mongoose";
 import connectDB from "../config/db.js";
